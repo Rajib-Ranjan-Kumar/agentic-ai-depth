@@ -1,0 +1,30 @@
+[project]
+name = "agentic-ai-depth"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rajib-Ranjan-Kumar", email = "jaiswalrajib98192@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.4.7",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.3",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.1.3",
+    "langchain-huggingface>=1.3.0",
+    "langgraph>=1.2.17",
+    "langgraph-checkpoint-postgres>=3.3.0",
+    "langsmith>=0.14.12",
+    "psycopg[binary,pool]>=3.3.10",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+agentic-ai-depth = "agentic_ai_depth:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"

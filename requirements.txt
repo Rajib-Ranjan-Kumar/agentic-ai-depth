@@ -1,0 +1,12 @@
+langchain-community
+langgraph
+dotenv
+langchain-groq
+langsmith 
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain-google-genai
+langchain-huggingface
+langchain-core 
+langchain-huggingface 
+sentence-transformers
